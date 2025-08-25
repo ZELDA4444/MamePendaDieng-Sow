@@ -7,7 +7,7 @@
   elsif section.settings.layout_type == 'editorial'
     assign max_items = section.settings.max_collections
   elsif section.settings.layout_type == 'bento'
-    assign max_items = 4
+    assign max_items = 3
   elsif section.settings.layout_type == 'carousel'
     assign max_items = section.settings.columns | plus: 2
   elsif section.settings.layout_type == 'grid'
